@@ -1,0 +1,472 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Troubleshooting | DanceHub</title>
+
+    <link rel="stylesheet" href="Style.css?v=5">
+
+    <style>
+
+        body {
+            background: #F8F5FC;
+            color: #241438;
+        }
+
+
+        /* TROUBLESHOOTING HERO */
+
+        .trouble-hero {
+            padding: 75px 20px;
+            text-align: center;
+            color: white;
+            background:
+                radial-gradient(circle at 80% 20%, #70469B 0, transparent 35%),
+                linear-gradient(120deg, #170D2B, #382052);
+        }
+
+        .trouble-hero h1 {
+            font-size: 40px;
+            margin-bottom: 12px;
+            color: white;
+        }
+
+        .trouble-hero p {
+            color: #E8DDF5;
+            line-height: 1.7;
+        }
+
+
+        /* MAIN CONTAINER */
+
+        .trouble-container {
+            max-width: 950px;
+            margin: 55px auto;
+            padding: 0 20px;
+        }
+
+        .trouble-intro {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .trouble-intro h2 {
+            color: #382052;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .trouble-intro p {
+            color: #756783;
+        }
+
+
+        /* TROUBLESHOOTING CARDS */
+
+        .trouble-list {
+            display: grid;
+            gap: 18px;
+        }
+
+        .trouble-card {
+            background: white;
+            padding: 23px;
+            border-radius: 16px;
+            border: 1px solid #E9DDF3;
+            box-shadow: 0 6px 20px rgba(45, 20, 65, 0.06);
+            transition: 0.3s;
+        }
+
+        .trouble-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(45, 20, 65, 0.10);
+        }
+
+        .trouble-card h3 {
+            color: #70469B;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .trouble-card p {
+            color: #756783;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .trouble-card ul {
+            padding-left: 22px;
+            margin-top: 10px;
+            color: #756783;
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        .trouble-tip {
+            background: #F0E6FA;
+            border-left: 4px solid #9B6BCB;
+            padding: 13px;
+            border-radius: 8px;
+            margin-top: 13px;
+            color: #382052;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+
+        /* CONTACT SUPPORT */
+
+        .trouble-contact {
+            margin-top: 35px;
+            padding: 35px 25px;
+            text-align: center;
+            color: white;
+            background: linear-gradient(120deg, #382052, #70469B);
+            border-radius: 18px;
+        }
+
+        .trouble-contact h2 {
+            margin-bottom: 12px;
+            color: white;
+        }
+
+        .trouble-contact p {
+            color: #E8DDF5;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        .trouble-contact a {
+            display: inline-block;
+            background: #E9A6C8;
+            color: #241438;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .trouble-contact a:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 700px) {
+
+            .trouble-hero h1 {
+                font-size: 32px;
+            }
+
+            .trouble-card {
+                padding: 20px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+
+        <a href="Index.html">🏠 Home</a>
+
+        <a href="About.html">About Us</a>
+
+        <a href="Dance-choreography.php">💃 Dance Styles</a>
+
+        <a href="Teachers.php">👩‍🏫 Teachers</a>
+
+        <a href="Booking.php" class="nav-book-btn">Book Now</a>
+
+        <a href="contact.html">✉️ Contact Us</a>
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section class="trouble-hero">
+
+        <h1>🛠️ Troubleshooting Center</h1>
+
+        <p>
+            Having trouble using DanceHub? Find simple solutions to common problems.
+        </p>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="trouble-container">
+
+
+        <div class="trouble-intro">
+
+            <h2>How Can We Help?</h2>
+
+            <p>
+                Check the suggestions below to solve common DanceHub website issues.
+            </p>
+
+        </div>
+
+
+        <div class="trouble-list">
+
+
+            <!-- BOOKING PROBLEM -->
+
+            <section class="trouble-card">
+
+                <h3>📅 1. Unable to Submit a Booking</h3>
+
+                <p>
+                    If your dance class booking is not submitting, try these steps:
+                </p>
+
+                <ul>
+                    <li>Make sure all required fields are completed.</li>
+                    <li>Check that your email address is valid.</li>
+                    <li>Enter a valid phone number.</li>
+                    <li>Choose a dance style, teacher and preferred date.</li>
+                    <li>Try submitting the form again.</li>
+                </ul>
+
+                <div class="trouble-tip">
+                    💡 Tip: Check the confirmation message after submitting your booking.
+                </div>
+
+            </section>
+
+
+            <!-- WEBSITE PROBLEM -->
+
+            <section class="trouble-card">
+
+                <h3>🌐 2. Website Is Not Loading</h3>
+
+                <p>
+                    If DanceHub does not open properly:
+                </p>
+
+                <ul>
+                    <li>Check your internet connection.</li>
+                    <li>Refresh the browser page.</li>
+                    <li>Check that you are using the correct website address.</li>
+                    <li>Try opening the page in another browser.</li>
+                </ul>
+
+                <div class="trouble-tip">
+                    💡 Tip: If you are using the local development version, make sure Apache is running in XAMPP.
+                </div>
+
+            </section>
+
+
+            <!-- IMAGE AND DESIGN PROBLEM -->
+
+            <section class="trouble-card">
+
+                <h3>🎨 3. Images or Design Are Not Displaying</h3>
+
+                <p>
+                    If images, colours or page layouts appear incorrectly:
+                </p>
+
+                <ul>
+                    <li>Refresh the page.</li>
+                    <li>Try a hard refresh using Ctrl + F5.</li>
+                    <li>Check whether the image files are inside the correct project folder.</li>
+                    <li>Check the image paths and stylesheet links.</li>
+                </ul>
+
+                <div class="trouble-tip">
+                    💡 Tip: Make sure file names and extensions match the paths used in your HTML.
+                </div>
+
+            </section>
+
+
+            <!-- CONTACT FORM PROBLEM -->
+
+            <section class="trouble-card">
+
+                <h3>✉️ 4. Contact Form Is Not Working</h3>
+
+                <p>
+                    If you cannot send a message through the Contact Us page:
+                </p>
+
+                <ul>
+                    <li>Complete all required fields.</li>
+                    <li>Check that your email address is valid.</li>
+                    <li>Make sure the message is not empty.</li>
+                    <li>Try submitting the form again.</li>
+                </ul>
+
+                <div class="trouble-tip">
+                    💡 Tip: For the local version, make sure Apache and MySQL are running in XAMPP.
+                </div>
+
+            </section>
+
+
+            <!-- ADMIN LOGIN PROBLEM -->
+
+            <section class="trouble-card">
+
+                <h3>🔐 5. Admin Login Problems</h3>
+
+                <p>
+                    If an administrator cannot access the dashboard:
+                </p>
+
+                <ul>
+                    <li>Check the username and password.</li>
+                    <li>Make sure the database connection is working.</li>
+                    <li>Check that the required admin account exists in the database.</li>
+                    <li>Restart Apache and MySQL if the local server has stopped.</li>
+                </ul>
+
+                <div class="trouble-tip">
+                    🔒 Security reminder: Never share your administrator password with anyone.
+                </div>
+
+            </section>
+
+
+        </div>
+
+
+        <!-- CONTACT SUPPORT -->
+
+        <section class="trouble-contact">
+
+            <h2>Still Having Problems?</h2>
+
+            <p>
+                If these solutions do not help, contact our team and describe the issue you are experiencing.
+            </p>
+
+            <a href="contact.html">
+                ✉️ Contact Support
+            </a>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- COMMON DANCEHUB FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+
+            <!-- BRAND -->
+
+            <div class="footer-column footer-brand">
+
+                <h2>💃 DanceHub</h2>
+
+                <p>
+                    Discover your rhythm, explore different dance styles
+                    and enjoy learning about the beauty of dance.
+                </p>
+
+                <p class="footer-tagline">
+                    ✦ Dance • Create • Inspire ✦
+                </p>
+
+            </div>
+
+
+            <!-- EXPLORE -->
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="Index.html">🏠 Home</a>
+
+                <a href="About.html">✨ About Us</a>
+
+                <a href="Dance-choreography.php">💃 Dance Styles</a>
+
+                <a href="Teachers.php">👩‍🏫 Our Teachers</a>
+
+                <a href="Booking.php">📅 Book a Class</a>
+
+            </div>
+
+
+            <!-- HELP AND SUPPORT -->
+
+            <div class="footer-column">
+
+                <h3>Help & Support</h3>
+
+                <a href="help.html">❓ Help Center</a>
+
+                <a href="settings.html">⚙️ Settings</a>
+
+                <a href="troubleshoot.html">🛠️ Troubleshooting</a>
+
+                <a href="contact.html">✉️ Contact Us</a>
+
+            </div>
+
+
+            <!-- ADMINISTRATION -->
+
+            <div class="footer-column">
+
+                <h3>Administration</h3>
+
+                <p>
+                    Manage DanceHub through the administrator portal.
+                </p>
+
+                <a href="AdminLogin.php" class="admin-link">
+                    🔐 Admin Portal →
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>© 2026 DanceHub. All Rights Reserved.</p>
+
+            <p>Made with 💜 for everyone who loves dance.</p>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>

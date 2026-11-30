@@ -1,0 +1,478 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings | DanceHub</title>
+
+    <link rel="stylesheet" href="Style.css?v=5">
+
+    <style>
+
+        body {
+            background: #F8F5FC;
+            color: #241438;
+        }
+
+
+        /* SETTINGS HERO */
+
+        .settings-hero {
+            padding: 75px 20px;
+            text-align: center;
+            color: white;
+            background:
+                radial-gradient(circle at 15% 20%, #70469B 0, transparent 35%),
+                linear-gradient(120deg, #170D2B, #382052);
+        }
+
+        .settings-hero h1 {
+            font-size: 42px;
+            margin-bottom: 12px;
+            color: white;
+        }
+
+        .settings-hero p {
+            color: #E8DDF5;
+            font-size: 16px;
+        }
+
+
+        /* SETTINGS CONTAINER */
+
+        .settings-container {
+            max-width: 1050px;
+            margin: 55px auto;
+            padding: 0 20px;
+        }
+
+        .settings-intro {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .settings-intro h2 {
+            color: #382052;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .settings-intro p {
+            color: #756783;
+        }
+
+
+        /* SETTINGS GRID */
+
+        .settings-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .setting-card {
+            background: white;
+            border: 1px solid #E9DDF3;
+            border-radius: 18px;
+            padding: 25px;
+            box-shadow: 0 7px 22px rgba(45, 20, 65, 0.06);
+            transition: 0.3s;
+        }
+
+        .setting-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(45, 20, 65, 0.12);
+        }
+
+        .setting-heading {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            margin-bottom: 15px;
+        }
+
+        .setting-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 14px;
+            background: #F0E6FA;
+            font-size: 23px;
+        }
+
+        .setting-heading h3 {
+            color: #382052;
+            font-size: 19px;
+        }
+
+        .setting-card p {
+            color: #756783;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .setting-note {
+            margin-top: 15px;
+            padding: 12px;
+            border-radius: 10px;
+            background: #F8F5FC;
+            color: #70469B;
+            font-size: 13px;
+        }
+
+        .setting-link {
+            display: inline-block;
+            margin-top: 16px;
+            color: #70469B;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .setting-link:hover {
+            color: #D779AC;
+        }
+
+
+        /* SETTINGS HELP */
+
+        .settings-help {
+            margin-top: 30px;
+            padding: 30px;
+            border-radius: 18px;
+            text-align: center;
+            color: white;
+            background: linear-gradient(120deg, #382052, #70469B);
+        }
+
+        .settings-help h2 {
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        .settings-help p {
+            color: #E8DDF5;
+            margin-bottom: 18px;
+        }
+
+        .settings-help a {
+            display: inline-block;
+            padding: 11px 22px;
+            background: #E9A6C8;
+            color: #241438;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .settings-help a:hover {
+            background: white;
+        }
+
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 700px) {
+
+            .settings-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .settings-hero h1 {
+                font-size: 32px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+
+        <a href="Index.html">🏠 Home</a>
+
+        <a href="About.html">About Us</a>
+
+        <a href="Dance-choreography.php">💃 Dance Styles</a>
+
+        <a href="Teachers.php">👩‍🏫 Teachers</a>
+
+        <a href="Booking.php" class="nav-book-btn">Book Now</a>
+
+        <a href="contact.html">✉️ Contact Us</a>
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section class="settings-hero">
+
+        <h1>⚙️ Website Settings</h1>
+
+        <p>
+            Find useful information about using and managing your DanceHub experience.
+        </p>
+
+    </section>
+
+
+    <!-- SETTINGS CONTENT -->
+
+    <main class="settings-container">
+
+
+        <div class="settings-intro">
+
+            <h2>Explore Our Settings</h2>
+
+            <p>
+                Choose a section below to find the information you need.
+            </p>
+
+        </div>
+
+
+        <div class="settings-grid">
+
+
+            <!-- ACCOUNT INFORMATION -->
+
+            <div class="setting-card">
+
+                <div class="setting-heading">
+
+                    <div class="setting-icon">👤</div>
+
+                    <h3>Account Information</h3>
+
+                </div>
+
+                <p>
+                    Learn how to contact DanceHub if you need help with your booking details or personal information.
+                </p>
+
+                <div class="setting-note">
+                    Need assistance? Our support team can help with booking-related questions.
+                </div>
+
+                <a href="contact.html" class="setting-link">
+                    Contact Us →
+                </a>
+
+            </div>
+
+
+            <!-- BOOKING UPDATES -->
+
+            <div class="setting-card">
+
+                <div class="setting-heading">
+
+                    <div class="setting-icon">🔔</div>
+
+                    <h3>Booking Updates</h3>
+
+                </div>
+
+                <p>
+                    Find out how to ask about the status of a submitted class booking.
+                </p>
+
+                <div class="setting-note">
+                    Contact DanceHub with your booking details to request an update.
+                </div>
+
+                <a href="contact.html" class="setting-link">
+                    Ask About a Booking →
+                </a>
+
+            </div>
+
+
+            <!-- PRIVACY AND SECURITY -->
+
+            <div class="setting-card">
+
+                <div class="setting-heading">
+
+                    <div class="setting-icon">🔒</div>
+
+                    <h3>Privacy & Security</h3>
+
+                </div>
+
+                <p>
+                    Be careful when sharing personal information.
+                    Only submit details needed for your class booking or enquiry.
+                </p>
+
+                <div class="setting-note">
+                    Never share your passwords or sensitive account information.
+                </div>
+
+                <a href="contact.html" class="setting-link">
+                    Privacy Enquiries →
+                </a>
+
+            </div>
+
+
+            <!-- HELP AND SUPPORT -->
+
+            <div class="setting-card">
+
+                <div class="setting-heading">
+
+                    <div class="setting-icon">💬</div>
+
+                    <h3>Help & Support</h3>
+
+                </div>
+
+                <p>
+                    Find answers to common questions about DanceHub and learn how to get assistance.
+                </p>
+
+                <div class="setting-note">
+                    Visit our Help Center for frequently asked questions.
+                </div>
+
+                <a href="help.html" class="setting-link">
+                    Visit Help Center →
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- HELP SECTION -->
+
+        <section class="settings-help">
+
+            <h2>Need More Assistance?</h2>
+
+            <p>
+                Our Help Center and Contact page are available to guide you.
+            </p>
+
+            <a href="help.html">
+                Explore Help Center
+            </a>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- COMMON DANCEHUB FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+
+            <!-- BRAND -->
+
+            <div class="footer-column footer-brand">
+
+                <h2>💃 DanceHub</h2>
+
+                <p>
+                    Discover your rhythm, explore different dance styles
+                    and enjoy learning about the beauty of dance.
+                </p>
+
+                <p class="footer-tagline">
+                    ✦ Dance • Create • Inspire ✦
+                </p>
+
+            </div>
+
+
+            <!-- EXPLORE -->
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="Index.html">🏠 Home</a>
+
+                <a href="About.html">✨ About Us</a>
+
+                <a href="Dance-choreography.php">💃 Dance Styles</a>
+
+                <a href="Teachers.php">👩‍🏫 Our Teachers</a>
+
+                <a href="Booking.php">📅 Book a Class</a>
+
+            </div>
+
+
+            <!-- HELP AND SUPPORT -->
+
+            <div class="footer-column">
+
+                <h3>Help & Support</h3>
+
+                <a href="help.html">❓ Help Center</a>
+
+                <a href="settings.html">⚙️ Settings</a>
+
+                <a href="troubleshoot.html">🛠️ Troubleshooting</a>
+
+                <a href="contact.html">✉️ Contact Us</a>
+
+            </div>
+
+
+            <!-- ADMINISTRATION -->
+
+            <div class="footer-column">
+
+                <h3>Administration</h3>
+
+                <p>
+                    Manage DanceHub through the administrator portal.
+                </p>
+
+                <a href="AdminLogin.php" class="admin-link">
+                    🔐 Admin Portal →
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>© 2026 DanceHub. All Rights Reserved.</p>
+
+            <p>Made with 💜 for everyone who loves dance.</p>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>

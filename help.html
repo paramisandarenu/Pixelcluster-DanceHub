@@ -1,0 +1,661 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Help Center | DanceHub</title>
+    <link rel="stylesheet" href="Style.css?v=5">
+
+    <style>
+
+        /* HELP HERO */
+
+        .help-hero {
+            padding: 75px 8%;
+            text-align: center;
+            background: linear-gradient(135deg, #170D2B, #382052, #70469B);
+            color: white;
+        }
+
+        .help-hero .tag {
+            color: #E9A6C8;
+            letter-spacing: 4px;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .help-hero h1 {
+            font-size: clamp(36px, 5vw, 52px);
+            margin: 18px 0;
+            color: white;
+        }
+
+        .help-hero h1 span {
+            color: #E9A6C8;
+        }
+
+        .help-hero p {
+            color: #E8DDF5;
+            line-height: 1.8;
+            max-width: 650px;
+            margin: auto;
+        }
+
+
+        /* HELP CONTAINER */
+
+        .help-container {
+            max-width: 1050px;
+            margin: auto;
+            padding: 65px 6%;
+        }
+
+
+        /* SECTION HEADINGS */
+
+        .help-heading {
+            text-align: center !important;
+            margin-bottom: 40px !important;
+            padding: 20px 15px !important;
+        }
+
+        .help-heading .tag {
+            color: #70469B !important;
+            font-weight: 900 !important;
+            letter-spacing: 3px !important;
+            font-size: 13px !important;
+            margin-bottom: 12px !important;
+        }
+
+        .help-heading h2 {
+            color: #241438 !important;
+            font-size: 36px !important;
+            font-weight: 900 !important;
+            margin: 12px 0 !important;
+        }
+
+        .help-heading p {
+            color: #49345F !important;
+            font-size: 16px !important;
+            line-height: 1.8 !important;
+        }
+
+
+        /* HELP CATEGORIES */
+
+        .help-categories {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 65px;
+        }
+
+        .help-category {
+            padding: 28px 20px;
+            background: #F0E9F8;
+            border-radius: 18px;
+            text-align: center;
+            transition: .3s;
+        }
+
+        .help-category:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px rgba(56,32,82,.12);
+        }
+
+        .help-category .icon {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+
+        .help-category h3 {
+            color: #382052;
+            margin-bottom: 10px;
+        }
+
+        .help-category p {
+            color: #746781;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+
+        /* FAQ */
+
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .faq-item {
+            background: white;
+            border: 1px solid #E8DDF5;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(56,32,82,.05);
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 20px 23px;
+            border: none;
+            background: white;
+            color: #382052;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            text-align: left;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .faq-question:hover {
+            background: #F8F5FC;
+        }
+
+        .faq-icon {
+            color: #70469B;
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+
+        .faq-answer {
+            display: none;
+            padding: 0 23px 22px;
+            color: #685C75;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        .faq-item.active .faq-question {
+            background: #F8F5FC;
+        }
+
+
+        /* SUPPORT SECTION */
+
+        .support-section {
+            margin-top: 65px;
+            padding: 45px 25px;
+            text-align: center;
+            border-radius: 24px;
+            background: linear-gradient(135deg, #241438, #70469B);
+            color: white;
+        }
+
+        .support-section .support-icon {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .support-section h2 {
+            font-size: 29px;
+            margin-bottom: 12px;
+            color: white;
+        }
+
+        .support-section p {
+            color: #E8DDF5;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .support-btn {
+            display: inline-block;
+            padding: 13px 28px;
+            border-radius: 30px;
+            background: #E9A6C8;
+            color: #241438;
+            text-decoration: none;
+            font-weight: bold;
+            transition: .3s;
+        }
+
+        .support-btn:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+
+        /* RESPONSIVE DESIGN */
+
+        @media(max-width: 768px) {
+
+            .help-categories {
+                grid-template-columns: 1fr;
+            }
+
+            .help-heading h2 {
+                font-size: 28px !important;
+            }
+
+            .faq-question {
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+
+        <a href="index.html">🏠 Home</a>
+
+        <a href="about.html">About Us</a>
+
+        <a href="Dance-choreography.php">💃 Dance Styles</a>
+
+        <a href="Teachers.php">👩‍🏫 Teachers</a>
+
+        <a href="Booking.php" class="nav-book-btn">Book Now</a>
+
+        <a href="contact.html">✉️ Contact Us</a>
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <header class="help-hero">
+
+        <div class="tag">DANCEHUB SUPPORT</div>
+
+        <h1>How Can We <span>Help You?</span></h1>
+
+        <p>
+            Welcome to our Help Center! Find answers to common
+            questions and learn how to make the most of your
+            DanceHub experience.
+        </p>
+
+    </header>
+
+
+    <main class="help-container">
+
+
+        <!-- CATEGORIES -->
+
+        <section>
+
+            <div class="help-heading">
+
+                <div style="color:#70469B !important; font-size:14px; font-weight:900; letter-spacing:3px;">
+                    ✦ QUICK SUPPORT ✦
+                </div>
+
+                <h2 style="color:#241438 !important; font-size:36px; font-weight:900; margin:15px 0;">
+                    Explore Help Topics
+                </h2>
+
+                <p style="color:#49345F !important; font-size:16px;">
+                    Choose a topic to find useful information.
+                </p>
+
+            </div>
+
+
+            <div class="help-categories">
+
+
+                <div class="help-category">
+
+                    <div class="icon">📅</div>
+
+                    <h3>Class Bookings</h3>
+
+                    <p>
+                        Learn how to explore dance classes and submit a booking request.
+                    </p>
+
+                </div>
+
+
+                <div class="help-category">
+
+                    <div class="icon">💃</div>
+
+                    <h3>Dance Styles</h3>
+
+                    <p>
+                        Discover the different dance styles available on DanceHub.
+                    </p>
+
+                </div>
+
+
+                <div class="help-category">
+
+                    <div class="icon">👩‍🏫</div>
+
+                    <h3>Teachers</h3>
+
+                    <p>
+                        Find information about our dance instructors.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- FAQ -->
+
+        <section>
+
+            <div class="help-heading">
+
+                <div style="color:#70469B !important; font-size:14px; font-weight:900; letter-spacing:3px;">
+                    ✦ GOT QUESTIONS? ✦
+                </div>
+
+                <h2 style="color:#241438 !important; font-size:36px; font-weight:900; margin:15px 0;">
+                    Frequently Asked Questions
+                </h2>
+
+                <p style="color:#49345F !important; font-size:16px;">
+                    Here are answers to some common questions.
+                </p>
+
+            </div>
+
+
+            <div class="faq-list">
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question" type="button">
+
+                        How can I book a dance class?
+
+                        <span class="faq-icon">+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        Visit the Dance Styles or Teachers page.
+                        Choose a suitable class and click Book Now.
+                        Complete the booking form and submit your request.
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question" type="button">
+
+                        Do I need an account to book a class?
+
+                        <span class="faq-icon">+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        No. You can submit a dance class booking
+                        request through our booking form without
+                        creating a customer account.
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question" type="button">
+
+                        Can beginners join DanceHub classes?
+
+                        <span class="faq-icon">+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        Yes! People who are new to dancing can
+                        explore the available dance styles and
+                        contact us to find a suitable class.
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question" type="button">
+
+                        How can I check my booking status?
+
+                        <span class="faq-icon">+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        After submitting a booking request, you can
+                        contact DanceHub through the Contact Us page
+                        to ask about its status.
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question" type="button">
+
+                        Can I change or cancel my booking?
+
+                        <span class="faq-icon">+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        Please contact DanceHub with your booking
+                        details to request a change or cancellation.
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+                    <button class="faq-question" type="button">
+
+                        How can I contact DanceHub?
+
+                        <span class="faq-icon">+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        Visit our Contact Us page and submit your
+                        name, email address and message. Our team
+                        can review your enquiry.
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- SUPPORT -->
+
+        <section class="support-section">
+
+            <div class="support-icon">💌</div>
+
+            <h2>Still Need Help?</h2>
+
+            <p>
+                Couldn't find the answer you were looking for?
+                Send us a message and let us know how we can help.
+            </p>
+
+            <a href="contact.html" class="support-btn">
+                Contact Us ✨
+            </a>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- COMMON DANCEHUB FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+
+            <!-- BRAND -->
+
+            <div class="footer-column footer-brand">
+
+                <h2>💃 DanceHub</h2>
+
+                <p>
+                    Discover your rhythm, explore different dance styles
+                    and enjoy learning about the beauty of dance.
+                </p>
+
+                <p class="footer-tagline">
+                    ✦ Dance • Create • Inspire ✦
+                </p>
+
+            </div>
+
+
+            <!-- EXPLORE -->
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="index.html">🏠 Home</a>
+
+                <a href="about.html">✨ About Us</a>
+
+                <a href="Dance-choreography.php">💃 Dance Styles</a>
+
+                <a href="Teachers.php">👩‍🏫 Our Teachers</a>
+
+                <a href="Booking.php">📅 Book a Class</a>
+
+            </div>
+
+
+            <!-- HELP AND SUPPORT -->
+
+            <div class="footer-column">
+
+                <h3>Help & Support</h3>
+
+                <a href="help.html">❓ Help Center</a>
+
+                <a href="settings.html">⚙️ Settings</a>
+
+                <a href="troubleshoot.html">🛠️ Troubleshooting</a>
+
+                <a href="contact.html">✉️ Contact Us</a>
+
+            </div>
+
+
+            <!-- ADMINISTRATION -->
+
+            <div class="footer-column">
+
+                <h3>Administration</h3>
+
+                <p>
+                    Manage DanceHub through the administrator portal.
+                </p>
+
+                <a href="AdminLogin.php" class="admin-link">
+                    🔐 Admin Portal →
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>© 2026 DanceHub. All Rights Reserved.</p>
+
+            <p>Made with 💜 for everyone who loves dance.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- FAQ INTERACTION -->
+
+    <script>
+
+        const faqItems = document.querySelectorAll(".faq-item");
+
+        faqItems.forEach(item => {
+
+            const question = item.querySelector(".faq-question");
+            const icon = item.querySelector(".faq-icon");
+
+            question.addEventListener("click", () => {
+
+                const isOpen = item.classList.contains("active");
+
+                item.classList.toggle("active");
+
+                icon.textContent = isOpen ? "+" : "−";
+
+            });
+
+        });
+
+    </script>
+
+
+</body>
+
+</html>
