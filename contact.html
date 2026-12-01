@@ -1,0 +1,592 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | DanceHub</title>
+
+    <link rel="stylesheet" href="Style.css?v=5">
+
+    <style>
+
+        body {
+            background: #F8F5FC;
+            color: #241438;
+        }
+
+
+        /* NAVIGATION */
+
+        .navbar {
+            display: flex !important;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 28px;
+            padding: 20px;
+        }
+
+        .navbar a {
+            text-decoration: none;
+        }
+
+
+        /* HERO */
+
+        .contact-hero {
+            background: linear-gradient(135deg, #170D2B, #382052, #70469B);
+            padding: 65px 8%;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-hero::after {
+            content: "✦";
+            position: absolute;
+            right: 10%;
+            top: 5px;
+            font-size: 180px;
+            color: rgba(255,255,255,0.08);
+        }
+
+        .hero-content {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-icon {
+            width: 85px;
+            height: 85px;
+            min-width: 85px;
+            border-radius: 25px;
+            background: rgba(255,255,255,0.16);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 42px;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .hero-content h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        .hero-content p {
+            color: #E8DDF5;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+
+        /* SUCCESS MESSAGE */
+
+        .success-message {
+            display: none;
+            max-width: 1060px;
+            margin: 25px auto -20px;
+            padding: 18px 22px;
+            background: #E8F8EE;
+            color: #207A45;
+            border: 1px solid #A8DFBB;
+            border-radius: 12px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+
+        /* CONTACT LAYOUT */
+
+        .contact-section {
+            max-width: 1100px;
+            margin: 55px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 35px;
+            align-items: stretch;
+        }
+
+
+        /* CONTACT INFORMATION */
+
+        .contact-info {
+            background: linear-gradient(145deg, #382052, #170D2B);
+            color: white;
+            padding: 38px;
+            border-radius: 22px;
+            box-shadow: 0 12px 30px rgba(36,20,56,0.15);
+        }
+
+        .contact-info h2 {
+            font-size: 25px;
+            margin-bottom: 15px;
+            color: white;
+        }
+
+        .contact-info > p {
+            color: #E8DDF5;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 27px 0;
+        }
+
+        .info-icon {
+            width: 48px;
+            height: 48px;
+            min-width: 48px;
+            background: rgba(197,165,232,0.18);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+        }
+
+        .info-item h3 {
+            font-size: 14px;
+            margin-bottom: 6px;
+            color: #E9A6C8;
+        }
+
+        .info-item p {
+            font-size: 14px;
+            color: white;
+        }
+
+
+        /* CONTACT FORM */
+
+        .contact-form {
+            background: white;
+            padding: 38px;
+            border-radius: 22px;
+            box-shadow: 0 10px 35px rgba(56,32,82,0.09);
+            border: 1px solid #E8DDF5;
+        }
+
+        .contact-form h2 {
+            font-size: 26px;
+            color: #382052;
+            margin-bottom: 8px;
+        }
+
+        .form-description {
+            color: #806C91;
+            margin-bottom: 28px;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 9px;
+            color: #382052;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid #E3D7EF;
+            border-radius: 12px;
+            outline: none;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            background: #FCFAFE;
+            color: #241438;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: #9B6BCB;
+            box-shadow: 0 0 0 3px rgba(155,107,203,0.13);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+        }
+
+        .send-button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #70469B, #9B6BCB);
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .send-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 18px rgba(112,70,155,0.3);
+        }
+
+
+        /* RESPONSIVE DESIGN */
+
+        @media(max-width: 750px) {
+
+            .contact-section {
+                grid-template-columns: 1fr;
+                margin: 30px auto;
+            }
+
+            .hero-content h1 {
+                font-size: 29px;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 27px;
+            }
+
+            .navbar {
+                gap: 15px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <!-- MAIN NAVIGATION -->
+
+    <nav class="navbar">
+
+        <a href="index.html">🏠 Home</a>
+
+        <a href="about.html">About Us</a>
+
+        <a href="Dance-choreography.php">💃 Dance Styles</a>
+
+        <a href="Teachers.php">👩‍🏫 Teachers</a>
+
+        <a href="Booking.php" class="nav-book-btn">Book Now</a>
+
+        <a href="contact.html">✉️ Contact Us</a>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <header class="contact-hero">
+
+        <div class="hero-content">
+
+            <div class="hero-icon">✉️</div>
+
+            <div>
+
+                <h1>Let's Talk!</h1>
+
+                <p>
+                    We're here to help. Send us a message anytime.
+                </p>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- SUCCESS MESSAGE -->
+
+    <div id="success-message" class="success-message">
+
+        💜 Thank you for contacting DanceHub!
+        Your message has been successfully submitted.
+
+    </div>
+
+
+    <!-- CONTACT CONTENT -->
+
+    <main class="contact-section">
+
+
+        <!-- CONTACT INFORMATION -->
+
+        <section class="contact-info">
+
+            <h2>Get in Touch ✨</h2>
+
+            <p>
+                Have a question, suggestion or need assistance?
+                We'd love to hear from you. Our team is happy
+                to help make your experience better.
+            </p>
+
+
+            <div class="info-item">
+
+                <div class="info-icon">💌</div>
+
+                <div>
+
+                    <h3>Email Us</h3>
+
+                    <p>support@dancehub.com</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="info-item">
+
+                <div class="info-icon">⏰</div>
+
+                <div>
+
+                    <h3>Support Hours</h3>
+
+                    <p>Monday – Friday</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="info-item">
+
+                <div class="info-icon">💜</div>
+
+                <div>
+
+                    <h3>Our Promise</h3>
+
+                    <p>We're always happy to help!</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT FORM -->
+
+        <section class="contact-form">
+
+            <h2>Send Us a Message</h2>
+
+            <p class="form-description">
+                Fill in the details below and let us know how we can help.
+            </p>
+
+
+            <form action="send_message.php" method="POST">
+
+
+                <div class="form-group">
+
+                    <label for="name">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        maxlength="100"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        maxlength="150"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">Your Message</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="send-button">
+                    ✉️ Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- CREATIVE FOOTER - SAME AS INDEX.HTML -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+
+            <!-- BRAND INFORMATION -->
+
+            <div class="footer-column footer-brand">
+
+                <h2>💃 DanceHub</h2>
+
+                <p>
+                    Discover your rhythm, explore different dance styles
+                    and enjoy learning about the beauty of dance.
+                </p>
+
+                <p class="footer-tagline">
+                    ✦ Dance • Create • Inspire ✦
+                </p>
+
+            </div>
+
+
+            <!-- EXPLORE LINKS -->
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="index.html">🏠 Home</a>
+
+                <a href="about.html">✨ About Us</a>
+
+                <a href="Dance-choreography.php">💃 Dance Styles</a>
+
+                <a href="Teachers.php">👩‍🏫 Our Teachers</a>
+
+                <a href="Booking.php">📅 Book a Class</a>
+
+            </div>
+
+
+            <!-- HELP AND SUPPORT -->
+
+            <div class="footer-column">
+
+                <h3>Help & Support</h3>
+
+                <a href="help.html">❓ Help Center</a>
+
+                <a href="settings.html">⚙️ Settings</a>
+
+                <a href="troubleshoot.html">🛠️ Troubleshooting</a>
+
+                <a href="contact.html">✉️ Contact Us</a>
+
+            </div>
+
+
+            <!-- ADMINISTRATION -->
+
+            <div class="footer-column">
+
+                <h3>Administration</h3>
+
+                <p>
+                    Manage DanceHub through the administrator portal.
+                </p>
+
+                <a href="AdminLogin.php" class="admin-link">
+                    🔐 Admin Portal →
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>© 2026 DanceHub. All Rights Reserved.</p>
+
+            <p>Made with 💜 for everyone who loves dance.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- SUCCESS MESSAGE SCRIPT -->
+
+    <script>
+
+        const params = new URLSearchParams(window.location.search);
+
+        if (params.get("sent") === "success") {
+
+            const message = document.getElementById("success-message");
+
+            message.style.display = "block";
+
+            window.history.replaceState(
+                {},
+                document.title,
+                window.location.pathname
+            );
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>

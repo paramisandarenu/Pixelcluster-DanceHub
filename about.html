@@ -1,0 +1,657 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | DanceHub</title>
+
+    <link rel="stylesheet" href="Style.css?v=5">
+
+    <style>
+
+        /* ABOUT HERO */
+
+        .about-hero {
+            min-height: 430px;
+            padding: 90px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(135deg, #170D2B, #382052, #70469B);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-hero::before,
+        .about-hero::after {
+            content: "✦";
+            position: absolute;
+            color: #E9A6C8;
+            font-size: 100px;
+            opacity: 0.25;
+        }
+
+        .about-hero::before {
+            top: 35px;
+            left: 10%;
+        }
+
+        .about-hero::after {
+            bottom: 25px;
+            right: 12%;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content .small-title {
+            color: #E9A6C8;
+            letter-spacing: 4px;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            margin: 20px 0;
+        }
+
+        .hero-content h1 span {
+            color: #E9A6C8;
+        }
+
+        .hero-content p {
+            font-size: 17px;
+            line-height: 1.9;
+            color: #E8DDF5;
+        }
+
+
+        /* ABOUT SECTIONS */
+
+        .about-section {
+            padding: 75px 8%;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-heading .tag {
+            color: #70469B;
+            font-weight: 800;
+            letter-spacing: 3px;
+            font-size: 13px;
+        }
+
+        .section-heading h2 {
+            color: #241438;
+            font-size: 36px;
+            font-weight: 800;
+            margin: 12px 0;
+        }
+
+        .section-heading p {
+            color: #685C75;
+            line-height: 1.7;
+        }
+
+
+        /* ABOUT INTRODUCTION */
+
+        .about-intro {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 45px;
+            align-items: center;
+        }
+
+        .about-image {
+            min-height: 350px;
+            border-radius: 25px;
+            background:
+                linear-gradient(135deg, rgba(23,13,43,.15), rgba(112,70,155,.2)),
+                url("https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=1000&q=85");
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 15px 35px rgba(56,32,82,.18);
+        }
+
+        .about-text h2 {
+            font-size: 32px;
+            color: #382052;
+            margin-bottom: 18px;
+        }
+
+        .about-text p {
+            color: #685C75;
+            line-height: 1.9;
+            margin-bottom: 15px;
+        }
+
+        .highlight {
+            color: #70469B;
+            font-weight: bold;
+        }
+
+
+        /* CORE VALUES */
+
+        .values-section {
+            background: #F0E9F8;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .value-card {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(56,32,82,.07);
+            transition: .3s;
+        }
+
+        .value-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(56,32,82,.14);
+        }
+
+        .value-icon {
+            width: 65px;
+            height: 65px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 18px;
+            background: #E8DDF5;
+            font-size: 30px;
+        }
+
+        .value-card h3 {
+            color: #382052;
+            margin-bottom: 12px;
+        }
+
+        .value-card p {
+            color: #746781;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+
+        /* MISSION AND VISION */
+
+        .mission-vision {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .mission-card {
+            padding: 40px;
+            border-radius: 24px;
+            background: linear-gradient(135deg, #241438 0%, #70469B 100%);
+            color: #FFFFFF;
+            box-shadow: 0 15px 30px rgba(56, 32, 82, 0.2);
+            border: 1px solid rgba(255,255,255,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mission-card:nth-child(2) {
+            background: linear-gradient(135deg, #70469B 0%, #D779AC 100%);
+        }
+
+        .mission-card .mission-icon {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .mission-card h3 {
+            color: #FFFFFF;
+            font-size: 27px;
+            margin-bottom: 18px;
+        }
+
+        .mission-card p {
+            color: #FFFFFF;
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+        .mission-heading {
+            text-align: center !important;
+            margin-bottom: 45px !important;
+            background: #F0E9F8 !important;
+            padding: 25px 15px !important;
+            border-radius: 18px !important;
+        }
+
+        .mission-heading .tag {
+            color: #70469B !important;
+            font-size: 14px !important;
+            font-weight: 900 !important;
+            letter-spacing: 4px !important;
+            margin-bottom: 12px !important;
+        }
+
+        .mission-heading h2 {
+            color: #241438 !important;
+            font-size: 38px !important;
+            font-weight: 900 !important;
+            margin: 10px 0 !important;
+        }
+
+        .mission-heading p {
+            color: #49345F !important;
+            font-size: 16px !important;
+            line-height: 1.7 !important;
+        }
+
+
+        /* CALL TO ACTION */
+
+        .about-cta {
+            text-align: center;
+            padding: 65px 8%;
+            background: linear-gradient(135deg, #E8DDF5, #F8F5FC);
+        }
+
+        .about-cta h2 {
+            color: #382052;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .about-cta p {
+            color: #685C75;
+            margin-bottom: 25px;
+        }
+
+        .about-btn {
+            display: inline-block;
+            padding: 14px 30px;
+            background: #70469B;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: .3s;
+        }
+
+        .about-btn:hover {
+            background: #382052;
+            transform: translateY(-3px);
+        }
+
+
+        /* RESPONSIVE DESIGN */
+
+        @media(max-width: 768px) {
+
+            .about-intro,
+            .values-grid,
+            .mission-vision {
+                grid-template-columns: 1fr;
+            }
+
+            .about-section {
+                padding: 55px 6%;
+            }
+
+            .about-image {
+                min-height: 270px;
+            }
+
+            .section-heading h2 {
+                font-size: 28px;
+            }
+
+            .mission-heading h2 {
+                font-size: 28px !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+
+        <a href="index.html">🏠 Home</a>
+
+        <a href="about.html">About Us</a>
+
+        <a href="Dance-choreography.php">💃 Dance Styles</a>
+
+        <a href="Teachers.php">👩‍🏫 Teachers</a>
+
+        <a href="Booking.php" class="nav-book-btn">Book Now</a>
+
+        <a href="contact.html">✉️ Contact Us</a>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <header class="about-hero">
+
+        <div class="hero-content">
+
+            <div class="small-title">
+                WELCOME TO DANCEHUB
+            </div>
+
+            <h1>
+                Where Passion Meets <span>Movement</span>
+            </h1>
+
+            <p>
+                Discover the joy of dance, express your creativity
+                and find your rhythm. DanceHub brings people together
+                through movement, music and inspiration.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- ABOUT INTRODUCTION -->
+
+    <section class="about-section">
+
+        <div class="about-intro">
+
+            <div class="about-image"></div>
+
+            <div class="about-text">
+
+                <h2>Discover the World of Dance</h2>
+
+                <p>
+                    Welcome to <span class="highlight">DanceHub</span>,
+                    a place created for people who love dance and want
+                    to explore their creativity through movement.
+                </p>
+
+                <p>
+                    Whether you are a beginner taking your first steps
+                    or someone who already enjoys dancing, DanceHub
+                    provides an opportunity to discover different
+                    dance styles and develop your skills.
+                </p>
+
+                <p>
+                    Our platform helps visitors explore dance styles,
+                    learn about instructors and submit class booking
+                    requests in one convenient place.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CORE VALUES -->
+
+    <section class="about-section values-section">
+
+        <div class="section-heading">
+
+            <div class="tag">WHAT MAKES US SPECIAL</div>
+
+            <h2>Our Core Values</h2>
+
+            <p>The ideas that inspire everything we do.</p>
+
+        </div>
+
+
+        <div class="values-grid">
+
+
+            <div class="value-card">
+
+                <div class="value-icon">💜</div>
+
+                <h3>Passion</h3>
+
+                <p>
+                    We believe dance begins with passion.
+                    We encourage everyone to discover and enjoy
+                    their love for movement.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <div class="value-icon">🌟</div>
+
+                <h3>Creativity</h3>
+
+                <p>
+                    We celebrate creativity and self-expression
+                    through different dance styles and experiences.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <div class="value-icon">🤝</div>
+
+                <h3>Community</h3>
+
+                <p>
+                    We believe dance connects people and creates
+                    opportunities to learn and grow together.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- MISSION AND VISION -->
+
+    <section class="about-section">
+
+        <div class="section-heading mission-heading">
+
+            <div class="tag">✦ OUR PURPOSE ✦</div>
+
+            <h2>Our Mission & Vision</h2>
+
+            <p>
+                What inspires us and guides our journey at DanceHub.
+            </p>
+
+        </div>
+
+
+        <div class="mission-vision">
+
+
+            <div class="mission-card">
+
+                <div class="mission-icon">🎯</div>
+
+                <h3>Our Mission</h3>
+
+                <p>
+                    To make discovering and accessing dance classes
+                    easier by providing a welcoming platform where
+                    people can explore dance styles, connect with
+                    instructors and express themselves.
+                </p>
+
+            </div>
+
+
+            <div class="mission-card">
+
+                <div class="mission-icon">✨</div>
+
+                <h3>Our Vision</h3>
+
+                <p>
+                    To create an inspiring dance community where
+                    people of different ages and skill levels can
+                    discover their potential and enjoy the art
+                    of dancing.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+
+    <section class="about-cta">
+
+        <h2>Ready to Find Your Rhythm?</h2>
+
+        <p>
+            Explore our dance styles and take your first step
+            towards an exciting dance experience.
+        </p>
+
+        <a href="Dance-choreography.php" class="about-btn">
+            Explore Dance Styles 💃
+        </a>
+
+    </section>
+
+
+    <!-- CREATIVE FOOTER - SAME AS INDEX.HTML -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+
+            <!-- BRAND INFORMATION -->
+
+            <div class="footer-column footer-brand">
+
+                <h2>💃 DanceHub</h2>
+
+                <p>
+                    Discover your rhythm, explore different dance styles
+                    and enjoy learning about the beauty of dance.
+                </p>
+
+                <p class="footer-tagline">
+                    ✦ Dance • Create • Inspire ✦
+                </p>
+
+            </div>
+
+
+            <!-- EXPLORE LINKS -->
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="index.html">🏠 Home</a>
+
+                <a href="about.html">✨ About Us</a>
+
+                <a href="Dance-choreography.php">💃 Dance Styles</a>
+
+                <a href="Teachers.php">👩‍🏫 Our Teachers</a>
+
+                <a href="Booking.php">📅 Book a Class</a>
+
+            </div>
+
+
+            <!-- HELP AND SUPPORT -->
+
+            <div class="footer-column">
+
+                <h3>Help & Support</h3>
+
+                <a href="help.html">❓ Help Center</a>
+
+                <a href="settings.html">⚙️ Settings</a>
+
+                <a href="troubleshoot.html">🛠️ Troubleshooting</a>
+
+                <a href="contact.html">✉️ Contact Us</a>
+
+            </div>
+
+
+            <!-- ADMINISTRATION -->
+
+            <div class="footer-column">
+
+                <h3>Administration</h3>
+
+                <p>
+                    Manage DanceHub through the administrator portal.
+                </p>
+
+                <a href="AdminLogin.php" class="admin-link">
+                    🔐 Admin Portal →
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>© 2026 DanceHub. All Rights Reserved.</p>
+
+            <p>Made with 💜 for everyone who loves dance.</p>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
