@@ -268,7 +268,7 @@ Possible future enhancements include:
 
 ## 👩‍💻 Developer
 
-**Developer:** Parami Sandarenu
+**Developer:** Parami Sandarenu Perera
 
 **Project Name:** DanceHub – Dance & Choreography Platform
 
