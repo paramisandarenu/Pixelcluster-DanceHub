@@ -255,7 +255,7 @@ Security features implemented in the project include:
 
 ## 👩‍💻 Developer
 
-**Developer:** Parami Sandarenu
+**Developer:** Parami Sandarenu Perera
 
 **Project Name:** DanceHub – Dance & Choreography Platform
 
