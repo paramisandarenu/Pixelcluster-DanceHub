@@ -253,19 +253,6 @@ Security features implemented in the project include:
 
 ---
 
-## 🚀 Future Improvements
-
-Possible future enhancements include:
-
-- Online payment integration.
-- Email booking confirmations.
-- Student registration and user accounts.
-- Dance class reviews and ratings.
-- Advanced class scheduling.
-- Administrative analytics and reports.
-
----
-
 ## 👩‍💻 Developer
 
 **Developer:** Parami Sandarenu Perera
